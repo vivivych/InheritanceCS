@@ -1,0 +1,4 @@
+Academy.Human,Franziska,VonKarma,20
+Academy.Student,Phoenix,Wright,34,Law,LW,90,100
+Academy.Teacher,Miya,Fey,25,Law,110
+Academy.Graduate,Miles,Edgeworth,35,Prosecution,PR,99,95,Law and order
